@@ -1,0 +1,104 @@
+{
+  "source": "bolt",
+  "source_archive": "project-bolt-sb1-5kkyjfjj.zip",
+  "capabilities": [
+    {
+      "capability": "application_code",
+      "source": "Vite + React + TypeScript DoorReady prototype",
+      "outcome": "DoorReady is ported to /; COD, prepaid, history persistence, reset, and language controls were verified",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "schema",
+      "source": "No schema or migrations found; Supabase SDK dependency is unused",
+      "outcome": "No source schema to migrate",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "records",
+      "source": "Parcel history is stored in browser localStorage; archive contains no user data export",
+      "outcome": "Keep the sample parcels in the preview; existing browser-held history is not included",
+      "status": "pending",
+      "next_action": "Await a user export or acceptance of sample-only parcel history"
+    },
+    {
+      "capability": "auth_identities",
+      "source": "No authentication or user identity system found",
+      "outcome": "No source accounts to migrate",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "authorization",
+      "source": "Role switch is a local prototype control, not a permission boundary",
+      "outcome": "Prototype role switching is preserved and verified; it is not an account security boundary",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "uploaded_file_bytes",
+      "source": "No uploaded-file storage or media found",
+      "outcome": "No file bytes to migrate",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "external_providers",
+      "source": "No provider calls found; browser speech APIs provide voice input and output",
+      "outcome": "Speech remains browser-native; typed fallback works, but live microphone access was denied during testing",
+      "status": "pending",
+      "next_action": "Test microphone recognition in a supported browser after granting permission"
+    },
+    {
+      "capability": "public_endpoints",
+      "source": "No public endpoints found",
+      "outcome": "No endpoints to migrate",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "callbacks",
+      "source": "No callbacks found",
+      "outcome": "No callbacks to migrate",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "webhooks",
+      "source": "No webhooks found",
+      "outcome": "No webhooks to migrate",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "schedules",
+      "source": "No scheduled jobs found",
+      "outcome": "No schedules to migrate",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "secrets",
+      "source": "No environment-variable names or credential files found",
+      "outcome": "No secrets to configure",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "cutover",
+      "source": "No source URL or custom-domain details provided",
+      "outcome": "No known external domain or callers need switching; production publishing was not requested",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "verification",
+      "source": "Build and browser preview exercised",
+      "outcome": "Build, route, typed COD/prepaid flows, refresh persistence, reset, role/language controls, and phone layout passed; old records and real microphone remain pending",
+      "status": "pending",
+      "next_action": "Receive an existing parcel-history export and verify microphone input with permission"
+    }
+  ]
+}

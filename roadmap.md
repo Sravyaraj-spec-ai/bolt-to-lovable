@@ -1,0 +1,5 @@
+- [x] Inspect the Bolt archive and record each detected capability.
+- [x] Port DoorReady’s delivery workflow, language options, voice input, and parcel history to `/`.
+- [x] Verify COD and prepaid handovers, local history after refresh, demo reset, languages, and phone layout.
+- [ ] Import existing browser parcel history — waiting for a user export; the ZIP contains no records.
+- [ ] Verify live microphone input — waiting for a supported browser with microphone permission.
